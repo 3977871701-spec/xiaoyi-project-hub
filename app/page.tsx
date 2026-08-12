@@ -24,7 +24,6 @@ const projects: Project[] = [
   { name: "agent-mesh", title: "Agent Mesh 多代理框架", description: "多代理任务协调、通信与执行框架。", category: "AI 与代理", language: "Python", url: "https://github.com/3977871701-spec/agent-mesh" },
   { name: "agent-mesh-mac", title: "AgentMesh 原生客户端", description: "面向 macOS 与 iOS 的 AgentMesh 原生应用。", category: "AI 与代理", language: "Swift", url: "https://github.com/3977871701-spec/agent-mesh-mac" },
   { name: "uumit-skill", title: "UUMit 智能体技能", description: "供 Hermes Agent 调用的 UUMit 服务能力封装。", category: "AI 与代理", language: "JavaScript", url: "https://github.com/3977871701-spec/uumit-skill" },
-  { name: "gpt", title: "GPT 实验仓库", description: "GPT 相关能力验证与实验项目。", category: "AI 与代理", language: "实验", url: "https://github.com/3977871701-spec/gpt" },
   { name: "ai-tutor", title: "AI Tutor 主项目", description: "包含机器学习模型的 AI 辅导系统主工程。", category: "教育与学习", language: "Python", url: "https://github.com/3977871701-spec/ai-tutor" },
   { name: "ai-tutor-qwen", title: "AI Tutor Qwen 版", description: "基于 Qwen 模型的 AI 辅导工具。", category: "教育与学习", language: "Python", url: "https://github.com/3977871701-spec/ai-tutor-qwen" },
   { name: "ai-tutor-web", title: "AI Tutor 网页版", description: "AI 辅导系统的网页交互版本。", category: "教育与学习", language: "HTML", url: "https://github.com/3977871701-spec/ai-tutor-web" },

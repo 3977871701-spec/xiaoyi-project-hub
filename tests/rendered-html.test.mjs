@@ -21,7 +21,7 @@ test("renders the Chinese project hub", async () => {
 
   const html = await response.text();
   assert.match(html, /小易项目库/);
-  assert.match(html, /32 个公开项目/);
+  assert.match(html, /<strong>31<\/strong><span>个公开项目<\/span>/);
   assert.match(html, /AI 语音多路灯控开关 V01/);
   assert.match(html, /EDA DCDC 降压转换器/);
   assert.match(html, /AI 漫剧生成工作流/);
@@ -33,6 +33,6 @@ test("contains all public repository links and the social card", async () => {
   const links = page.match(/https:\/\/github\.com\/3977871701-spec\/[^"]+/g) ?? [];
   const uniqueRepositoryLinks = new Set(links.filter((link) => !link.endsWith("3977871701-spec")));
 
-  assert.equal(uniqueRepositoryLinks.size, 32);
+  assert.equal(uniqueRepositoryLinks.size, 31);
   await access(new URL("../public/og.png", import.meta.url));
 });
